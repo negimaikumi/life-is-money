@@ -40,6 +40,8 @@
 @keyframes flick-hint{0%,8%{transform:none;opacity:1}25%{transform:translateY(-16px);opacity:1}36%{transform:translateY(-16px);opacity:0}37%{transform:none;opacity:0}46%,54%{transform:none;opacity:1}76%{transform:translateY(-44px);opacity:1}88%,100%{transform:translateY(-44px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.flick-hint i{animation:none}}
 
+/* 素材リンクは誤タップ防止で左下へ */
+.game-shell>footer{display:flex;flex-direction:row-reverse;justify-content:space-between}
 /* ピンボード実験: 勇者と敵は板の左右の足場に立つ */
 .playfield .stage-cast{--sprite-dot:var(--ledge-dot,3px);top:0;left:0;right:0;height:var(--ledge-y,40%)}
 .stage-cast .stage-actor{width:var(--ledge-w,64px);justify-items:center}
